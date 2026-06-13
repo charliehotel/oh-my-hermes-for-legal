@@ -8,6 +8,8 @@ description: |-
 version: 1.0.0
 author: copylawbot (ported from claude-for-legal by Anthropic)
 tags: [legal, research, us-law, federal-register, regulation]
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # US Legal Research
